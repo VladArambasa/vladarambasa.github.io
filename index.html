@@ -9,66 +9,55 @@
             font-family: 'Courier New', Courier, monospace;
             box-sizing: border-box;
         }
-		:root {
-			/* NAVBAR - BACKGROUNDS */
-		--ca: #a6f2ff; /* LOCHMARA - LIGHT BLUE */
-		--cb: #007ACC; /*  */
-		--cc: #f4f4f4; /* BEIGE */
-		--cd: #bbf3fc; /* EVEN LIGHTER LOCHMARA */
-		/* NAVBAR TEXT COLOURS */
-		--ta: #333;
-		}
+        :root {
+            /* NAVBAR - BACKGROUNDS */
+            --ca: #a6f2ff;
+            --cb: #007ACC;
+            --cc: #f4f4f4;
+            --cd: #bbf3fc;
+            /* NAVBAR TEXT COLOURS */
+            --ta: #333;
+        }
         body {
             margin: 0;
             padding: 0;
         }
-
         .container {
             display: flex;
             flex-direction: row;
             min-height: 100vh;
         }
-
         nav {
             width: 180px;
             background-color: var(--cc);
             padding: 20px;
         }
-
         nav img {
             height: 75px;
             border-radius: 65%;
         }
-
         nav h2, nav h3 {
             margin: 10px 0;
         }
-
         nav ul {
             list-style: none;
             padding: 0;
         }
-
         nav ul li {
             margin-bottom: 10px;
         }
-
         nav ul li a {
             text-decoration: none;
             color: #333;
         }
-
         main {
             padding: 20px;
             flex-grow: 1;
         }
-
-        /* ✅ Responsive layout for screens smaller than 768px */
         @media (max-width: 768px) {
             .container {
                 flex-direction: column;
             }
-
             nav {
                 width: 100%;
                 height: auto;
@@ -77,7 +66,6 @@
                 align-items: center;
                 text-align: center;
             }
-
             nav ul {
                 display: flex;
                 flex-wrap: wrap;
@@ -85,11 +73,9 @@
                 padding: 0;
                 margin: 10px 0;
             }
-
             nav ul li {
                 margin: 5px 10px;
             }
-
             main {
                 padding: 15px;
             }
@@ -97,13 +83,12 @@
     </style>
 </head>
 <body>
-	<div class="container">
+    <div class="container">
     <nav>
-		<img src="pictures/face.jpg" alt="Profile Image" style="height: 75px; border-radius: 65%;">
+        <img src="pictures/face.jpg" alt="Profile Image" style="height: 75px; border-radius: 65%;">
         <h2>VLAD ARAMBAȘA</h2>
         <h3>Main Page</h3>
-		<h3 style="text-decoration: underline;">Pages</h3>
-
+        <h3 style="text-decoration: underline;">Pages</h3>
         <ul>
             <li><a href="about/about-main.html">About</a></li>
             <li><a href="services/services-main.html">Services</a></li>
@@ -112,20 +97,32 @@
         </ul>
     </nav>
     <main>
-	<h1>Mae Govannen!</h1>
-		<p>Im erin lend en edhil. Vi i thŷr dhúath tol acharn en anann. Gwenniel i galad a vellyn sui ithil din thinniel, a naid bain laer nan aglar o imlad ennas.</p>
-	<h2>Minas Ennorath</h2>
-		<p>I fen nor anann sui galadhremmin ennorath. Ned mithril tol in eryn, a giliath edhellen linnatha vellyn i nimrais dîn a lim o calad galen.</p>
-	<h3>Estel en Taur</h3>
-		<p>Celebren i vellas naur dan in eryn vi i dúath úgarth. Edraith en emel naur a nin gwerian tol erin lend elvellon. Linnon ammen na i lais dîn ned erain sui ithil a galadh.</p>
-	<h3>Gilgalad a Mellonath</h3>
-		<p>Gilgalad broniant ennas ned mith hwest sui naur. Ned i dhúath palan-diriel gwilwileth din ned ennas. I naur en alfirin laer abonnen a naid celeblin sui i lûth erain.</p>
-	<h2>Dagor o Annon</h2>
-		<p>Dan annon veleth tol idhren sui thalion. Ned taur ah amarth din lend ah annon vi elin edhil. Galadh a gilith reniar sui lain ned dúath bain.</p>
-	<h3>Lothren vi Annûn</h3>
-		<p>Naid bain ir laegel sui vellyn en mellonath. Estel en ernil edhel renia ned annon i galad dîn. Vi i laer ennas thilia thalion bain, ned i lúth sui anann.</p>
+        <h1>Mae Govannen!</h1>
+        <p><strong>Vlad Arambașa</strong><br>
+        Mathematics &middot; Computer Science &middot; Artificial Intelligence &middot; Education<br>
+        Educator &middot; University teaching associate &middot; Developer<br>
+        Timișoara, Romania</p>
+
+        <p>Welcome to my corner of the Internet. I teach mathematics and computer science, develop software and explore the ways in which mathematical ideas can be put to work through computation.</p>
+
+        <p><i>“Not all those who wander are lost.”</i><br>
+        &mdash; J. R. R. Tolkien</p>
+
+        <hr>
+        <h2>What I Do</h2>
+        <p>My work ranges from teaching and scientific programming to mathematical modelling, artificial intelligence and the occasional experiment in a Linux terminal.</p>
+
+        <h2>Explore the Website</h2>
+        <ul>
+            <li><a href="about/about-main.html">About</a> &mdash; Academic background, interests and projects.</li>
+            <li><a href="teaching/teaching-main.html">Teaching</a> &mdash; Teaching activities and educational resources.</li>
+            <li><a href="services/services-main.html">Services</a> &mdash; Professional services.</li>
+            <li><a href="contact/contact-main.html">Contact</a> &mdash; Ways to get in touch.</li>
+            <li><a href="https://github.com/VladArambasa">GitHub</a> &mdash; Code, configurations and experiments.</li>
+        </ul>
+
+        <p><i>Research-minded. Education-oriented. Usually found in a terminal.</i></p>
     </main>
     </div>
 </body>
 </html>
-
